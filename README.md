@@ -5,18 +5,18 @@ Demo and Examples
 
 ![Cone Socket](Picture1.jpg)
 
-![Article Count 56](Picture2.png)
+<img src="Picture2.png" alt="Article Count 56" width="600">
 
 
 #Video
 
-![Article Count 56](https://perigroup-my.sharepoint.com/:v:/r/personal/pitambar_kundu_peri_com/Documents/Media.mp4?csf=1&web=1&e=VIIAfz)
+[Article Count 56](https://perigroup-my.sharepoint.com/:v:/r/personal/pitambar_kundu_peri_com/Documents/Media.mp4?csf=1&web=1&e=VIIAfz)
 
 
 Internal Tools
 
-![Tool Discovery](https://insight-tool-finder.lovable.app)
+[Tool Discovery](https://insight-tool-finder.lovable.app)
 
-![Trend Insights](https://peri-trend-spotlight.lovable.app)
+[Trend Insights](https://peri-trend-spotlight.lovable.app)
 
-![Idea Collection](https://peri-idea-hub.lovable.app)
+[Idea Collection](https://peri-idea-hub.lovable.app)
